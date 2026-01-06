@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zuniga Roofing Inc | Professional Roofing Services</title>
+    <meta name="description" content="Expert roofing services in Texas. Zuniga Roofing Constructions provides quality residential and commercial roofing solutions.">
+    <style>
+        /* CSS Styling for a Modern Look */
+        :root {
+            --primary-color: #d32f2f; /* Red branding */
+            --secondary-color: #1a1a1a; /* Dark gray */
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; line-height: 1.6; color: var(--text-dark); }
+        
+        /* Navigation */
+        nav { background: var(--secondary-color); color: var(--text-light); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary-color); }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+        nav a:hover { color: var(--primary-color); }
+
+        /* Hero Section */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1632750475125-0756350300f9?auto=format&fit=crop&q=80&w=1400') center/cover;
+            height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 0 20px;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; max-width: 700px; }
+        .cta-btn { background: var(--primary-color); color: white; padding: 15px 30px; border: none; border-radius: 5px; font-size: 1.1rem; cursor: pointer; text-decoration: none; margin-top: 20px; transition: 0.3s; }
+        .cta-btn:hover { background: #b71c1c; }
+
+        /* Services Section */
+        .services { padding: 5rem 5%; background: #f4f4f4; text-align: center; }
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .service-card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .service-card h3 { color: var(--primary-color); }
+
+        /* About Section (Keyword Target) */
+        .about { padding: 5rem 5%; display: flex; flex-wrap: wrap; align-items: center; gap: 40px; }
+        .about-text { flex: 1; min-width: 300px; }
+        .about-img { flex: 1; min-width: 300px; border-radius: 10px; overflow: hidden; }
+        .about-img img { width: 100%; height: auto; }
+
+        /* Footer */
+        footer { background: var(--secondary-color); color: white; padding: 3rem 5%; text-align: center; }
+        .footer-link { color: var(--primary-color); text-decoration: none; font-weight: bold; }
+
+        @media (max-width: 768px) { .hero h1 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ZUNIGA ROOFING</div>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Trusted Roofing Experts</h1>
+        <p>Providing high-quality residential and commercial roofing solutions for your peace of mind.</p>
+        <a href="https://zunigaroofinginc.com/" class="cta-btn">Get a Free Estimate</a>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Professional Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Roof Replacement</h3>
+                <p>Complete shingle and metal roof replacements using the highest quality GAF certified materials.</p>
+            </div>
+            <div class="service-card">
+                <h3>Roof Repairs</h3>
+                <p>Fast, reliable repairs for leaks, storm damage, and missing shingles to protect your home.</p>
+            </div>
+            <div class="service-card">
+                <h3>Commercial Roofing</h3>
+                <p>Tailored roofing systems for businesses, including flat roofs and TPO installations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-text">
+            <h2>About <a href="https://zunigaroofinginc.com/" style="text-decoration:none; color:inherit;">Zuniga Roofing Constructions</a></h2>
+            <p>At Zuniga Roofing, we pride ourselves on craftsmanship and integrity. With years of experience in the industry, our team is dedicated to providing Missouri City and surrounding areas with superior roofing protection.</p>
+            <p>Whether you need a simple patch-up or a full structural overhaul, <strong>Zuniga Roofing Constructions</strong> ensures your project is finished on time and within budget.</p>
+        </div>
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1628151214040-3987076d5483?auto=format&fit=crop&q=80&w=800" alt="Roofing Construction">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Zuniga Roofing Inc. All Rights Reserved.</p>
+        <p>Visit us at <a href="https://zunigaroofinginc.com/" class="footer-link">zunigaroofinginc.com</a></p>
+    </footer>
+
+</body>
+</html>
